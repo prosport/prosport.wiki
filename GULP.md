@@ -5,36 +5,38 @@
 * npm
 
 После того, как все установлено переходим сюда \repo\prosport\libraries\gulp\ и устанавливаем все модули:
-
 `npm install`
+
 Далее нужно открыть файл gulpfile.js и поправить пути в конфиге:
 
-var config = {
+`var config = {`
 
-    inputCSS: '../../public/stylesheets/styles.less',
-    outputCSS: '../../public/stylesheets/',
+    `inputCSS: '../../public/stylesheets/styles.less',`
+    `outputCSS: '../../public/stylesheets/',`
 
-    inputJS: [
-        '../../public/javascripts/jquery-1.11.2.min.js',
-        '../../public/javascripts/jquery.flexslider-min.js',
-        '../../public/javascripts/scripts.js'
-    ],
-    outputJS: '../../public/javascripts/'
+    `inputJS: [`
+        `'../../public/javascripts/jquery-1.11.2.min.js',`
+        `'../../public/javascripts/jquery.flexslider-min.js',`
+        `'../../public/javascripts/scripts.js'`
+    `],`
+    `outputJS: '../../public/javascripts/'`
 
-};
+`};`
+
 Пробуем собрать проект:
 
-# All
-build all
+`# All`
+`build all`
 
-# CSS Only
-build css
+`# CSS Only`
+`build css`
 
-# JS Only
-build js
+`# JS Only`
+`build js`
 
-# Or
-gulp --gulpfile gulpfile.js js css
+`# Or`
+`gulp --gulpfile gulpfile.js js css`
+
 Результатом выполнения будут файлы scripts.compiled.js в каталоге javascripts и styles.compiled.css в stylesheets соответственно.
 
 Корректировка шаблона
