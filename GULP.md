@@ -6,6 +6,7 @@
 
 После того, как все установлено переходим сюда \repo\prosport\libraries\gulp\ и устанавливаем все модули:
 `npm install`
+`npm install -g gulp`
 
 Далее нужно открыть файл gulpfile.js и поправить пути в конфиге:
 
